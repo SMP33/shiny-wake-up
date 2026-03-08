@@ -1,0 +1,7 @@
+{
+  "domain": "shiny_wake_up",
+  "name": "Shiny wake up",
+  "iot_class": "local_polling",
+  "version": "1.0.0",
+  "codeowners": ["@smp33"]
+}
